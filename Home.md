@@ -11,5 +11,4 @@
 
 ## Geschichte
 * Erstzulassung: 26.03.1987
-* Kauf: 
-* Umzug nach Hamburg:
+* Kauf: 02.11.1995 für 7.300 DM in Karlsruhe auf dem Automarkt
