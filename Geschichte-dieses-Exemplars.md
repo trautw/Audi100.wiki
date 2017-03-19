@@ -11,3 +11,9 @@
     Hörgelstr. 19
     76228 Karlsruhe
     km: 188000
+
+### Erstzulassung 26.03.1987
+
+### Produktion
+
+### Entwicklung
