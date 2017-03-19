@@ -1,6 +1,6 @@
 # Audi 100
 
-![Dieses Auto](https://github.com/trautw/Audi100/wiki/Geschichte-dieses-Exemplars) | ![Dieser Typ](https://github.com/trautw/Audi100/wiki/Geschichte-dieses-Modell) | ![Wartung](https://github.com/trautw/Audi100/wiki/Wartung) | [Mehr](https://github.com/trautw/Audi100/wiki/Weitere Infos) 
+![Dieses Auto](https://github.com/trautw/Audi100/wiki/Geschichte-dieses-Exemplars) | ![Dieser Typ](https://github.com/trautw/Audi100/wiki/Geschichte-dieses-Modell) | ![Wartung](https://github.com/trautw/Audi100/wiki/Wartung) | [Mehr](https://github.com/trautw/Audi100/wiki/Weitere-Infos) 
 
 ![Audi vor Windkraftwerk](https://github.com/trautw/Audi100/blob/master/pictures/20160410_153740.jpg?raw=true)
 
